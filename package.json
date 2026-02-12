@@ -1,0 +1,8 @@
+{
+  "name": "health-data-dao",
+  "version": "1.0.0",
+  "description": "Health Data DAO - Revolutionising Healthcare Data Management",
+  "scripts": {
+    "dev": "npx -y live-server --port=3000 --no-browser"
+  }
+}
